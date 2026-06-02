@@ -70,6 +70,3 @@ HR-Attrition-Prediction-System/
 * Advanced visualization dashboards
 * Cloud deployment
 
-## Author
-
-Akasam Ravi
